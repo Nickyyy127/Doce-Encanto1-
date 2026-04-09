@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Doce Encanto</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="formato.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>Doce Encanto</h1>
+        </div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="produtos.html">Produtos</a>
+            <a href="login.html">Login</a>
+            <a href="contato.html" class="active">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="contato" class="contact-section reveal">
+            <div class="contact-card glass-card">
+                <h2>Fale com a Doce Encanto</h2>
+                <p>Envie seu pedido, dúvida ou encomenda direto pelo WhatsApp.</p>
+                <div class="form-message" id="contactMessage"></div>
+                <form id="contactForm">
+                    <label>
+                        Nome
+                        <input type="text" id="contactName" placeholder="Seu nome" required>
+                    </label>
+                    <label>
+                        E-mail
+                        <input type="email" id="contactEmail" placeholder="seu@email.com" required>
+                    </label>
+                    <label>
+                        Mensagem
+                        <textarea id="contactMessageText" rows="5" placeholder="Escreva sua pergunta ou pedido" required></textarea>
+                    </label>
+                    <div class="contact-actions">
+                        <button type="submit" class="btn-chamativo">Enviar mensagem</button>
+                        <button type="button" id="contactWhatsappBtn" class="btn-detalhes whatsapp">Enviar via WhatsApp</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Doce Encanto. Todos os direitos reservados.</p>
+        <address>
+            <i class="bi bi-geo-alt-fill"></i> Rua dos Sabores, 123 - Cidade Doce - Brasil
+        </address>
+        <div class="icones">
+            <a href="https://web.whatsapp.com/" aria-label="WhatsApp">
+                <i class="bi bi-whatsapp"></i>
+            </a>
+            <a href="https://www.instagram.com/" aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="mailto:nicolly.exemplo@email.com" aria-label="E-mail">
+                <i class="bi bi-envelope-heart-fill"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

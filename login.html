@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Doce Encanto</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="formato.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>Doce Encanto</h1>
+        </div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="produtos.html">Produtos</a>
+            <a href="login.html" class="active">Login</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="login" class="login-section reveal">
+            <div class="login-card glass-card">
+                <div class="login-header">
+                    <h2>Minha Conta</h2>
+                    <p>Entre para ver pedidos, fidelidade e repetir seu último pedido.</p>
+                </div>
+                <div class="login-toggle">
+                    <button type="button" class="toggle-btn active" data-form="login">Entrar</button>
+                    <button type="button" class="toggle-btn" data-form="register">Criar conta</button>
+                </div>
+                <div class="form-message" id="authMessage"></div>
+                <form id="loginForm" class="auth-form active">
+                    <label>
+                        E-mail
+                        <input type="email" id="loginEmail" placeholder="seu@email.com" required>
+                    </label>
+                    <label>
+                        Senha
+                        <input type="password" id="loginPassword" placeholder="Min 6 caracteres" minlength="6" required>
+                    </label>
+                    <button type="submit" class="btn-chamativo">Entrar</button>
+                </form>
+                <form id="registerForm" class="auth-form">
+                    <label>
+                        Nome completo
+                        <input type="text" id="registerName" placeholder="Seu nome" required>
+                    </label>
+                    <label>
+                        E-mail
+                        <input type="email" id="registerEmail" placeholder="seu@email.com" required>
+                    </label>
+                    <label>
+                        Senha
+                        <input type="password" id="registerPassword" placeholder="Min 6 caracteres" minlength="6" required>
+                    </label>
+                    <button type="submit" class="btn-chamativo">Criar conta</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Doce Encanto. Todos os direitos reservados.</p>
+        <address>
+            <i class="bi bi-geo-alt-fill"></i> Rua dos Sabores, 123 - Cidade Doce - Brasil
+        </address>
+        <div class="icones">
+            <a href="https://web.whatsapp.com/" aria-label="WhatsApp">
+                <i class="bi bi-whatsapp"></i>
+            </a>
+            <a href="https://www.instagram.com/" aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="mailto:nicolly.exemplo@email.com" aria-label="E-mail">
+                <i class="bi bi-envelope-heart-fill"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

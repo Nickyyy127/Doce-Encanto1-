@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="stylesheet" href="produto.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos | Doce Encanto</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="formato.css">
+</head>
+<body class="page-produtos">
+
+    <header>
+        <div class="logo">
+            <a href="index.html" style="text-decoration: none;"><h1>Doce Encanto</h1></a>
+        </div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="produtos.html" class="active">Produtos</a>
+            <a href="login.html">Login</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <button class="open-cart" id="openCart" aria-label="Abrir carrinho">
+        <i class="bi bi-bag-heart"></i>
+        <span>Meu Carrinho</span>
+    </button>
+
+    <aside class="mini-cart" id="miniCart" aria-label="Resumo do carrinho">
+        <div class="mini-cart-header">
+            <div>
+                <h3>Seu Carrinho</h3>
+                <p>Finalize rápido com entrega ou retirada.</p>
+            </div>
+            <button class="close-cart" id="closeCart" aria-label="Fechar carrinho">×</button>
+        </div>
+        <div class="cart-summary">
+            <div class="cart-items"></div>
+            <div class="cart-empty">Seu carrinho está vazio. Adicione doces para ver o resumo aqui.</div>
+        </div>
+        <div class="cart-details">
+            <p class="loyalty-note">Doce Fidelidade: <strong id="pointsCount">18</strong> pontos</p>
+            <div class="cart-schedule">
+                <label>Entrega ou Retirada</label>
+                <div class="schedule-group">
+                    <label><input type="radio" name="orderType" value="Entrega" checked> Entrega</label>
+                    <label><input type="radio" name="orderType" value="Retirada"> Retirada</label>
+                </div>
+                <div class="schedule-fields">
+                    <input type="date" id="deliveryDate">
+                    <input type="time" id="deliveryTime">
+                </div>
+            </div>
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cartTotal">R$ 0,00</strong>
+            </div>
+            <button id="whatsappCheckout" class="btn-detalhes whatsapp">Pedir pelo WhatsApp</button>
+            <button id="repeatOrder" class="btn-detalhes">Repetir último pedido</button>
+        </div>
+    </aside>
+
+    <section class="produtos-hero">
+        <h2>Nosso Cardápio</h2>
+        <p>Cada detalhe pensado para adoçar seus momentos especiais.</p>
+    </section>
+
+    <div class="filtros-container">
+        <button class="filter-btn active" data-category="all">Todos</button>
+        <button class="filter-btn" data-category="gourmet">Gourmet</button>
+        <button class="filter-btn" data-category="gomas">Gomas</button>
+        <button class="filter-btn" data-category="cupcakes">Cupcakes</button>
+        <button class="filter-btn" data-category="bolos">Bolos</button>
+        <button class="filter-btn" data-category="presentes">Presentes</button>
+        <button class="filter-btn" data-category="diet">Linha Diet</button>
+    </div>
+
+    <section class="monte-caixa">
+        <div class="monte-caixa-card">
+            <div class="box-header">
+                <h2>Monte sua Caixa</h2>
+                <p>Escolha o tamanho e selecione seus sabores favoritos.</p>
+            </div>
+            <div class="box-sizes">
+                <button class="box-size active" data-size="6">6 unidades</button>
+                <button class="box-size" data-size="12">12 unidades</button>
+                <button class="box-size" data-size="24">24 unidades</button>
+            </div>
+            <div class="box-flavors">
+                <button class="flavor-option">Brigadeiro Belga</button>
+                <button class="flavor-option">Bento Cake</button>
+                <button class="flavor-option">Brownie Diet</button>
+                <button class="flavor-option">Box Floral</button>
+                <button class="flavor-option">Ovomaltine</button>
+                <button class="flavor-option">Ninho com Morango</button>
+            </div>
+            <p class="box-info">Selecionados: <span id="selectedCount">0</span> / <span id="boxCapacity">6</span></p>
+            <button id="addCustomBox" class="btn-detalhes">Adicionar Caixa ao Carrinho</button>
+        </div>
+    </section>
+
+    <main class="produtos-grid">
+        <div class="produto-card" data-category="gourmet" data-price="5.50">
+            <div class="badge">Destaque</div>
+            <div class="img-wrapper">
+                <img src="./img/AdobeStock_346954805.jpeg" alt="Brigadeiro Gourmet">
+                <div class="overlay">
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+            <div class="info-produto">
+                <div class="product-header">
+                    <h3>Brigadeiro Belga</h3>
+                    <button class="fav-btn" aria-label="Favoritar"><i class="bi bi-heart"></i></button>
+                </div>
+                <p>Chocolate 50% cacau com granulado puro belga.</p>
+                <span class="preco">R$ 5,50</span>
+                <button class="add-carrinho"><i class="bi bi-cart-plus"></i></button>
+            </div>
+        </div>
+
+        <div class="produto-card" data-category="bolos" data-price="45.00">
+            <div class="img-wrapper">
+                <img src="./img/AdobeStock_716013027.jpeg" alt="Bento Cake">
+                <div class="overlay">
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+            <div class="info-produto">
+                <div class="product-header">
+                    <h3>Bento Cake Personalizado</h3>
+                    <button class="fav-btn" aria-label="Favoritar"><i class="bi bi-heart"></i></button>
+                </div>
+                <p>Bolo de baunilha com recheio de ninho e morango.</p>
+                <span class="preco">R$ 45,00</span>
+                <button class="add-carrinho"><i class="bi bi-cart-plus"></i></button>
+            </div>
+        </div>
+
+        <div class="produto-card" data-category="presentes" data-price="89.90">
+            <div class="img-wrapper">
+                <img src="./img/AdobeStock_346954805.jpeg" alt="Caixa de Presente">
+                <div class="overlay">
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+            <div class="info-produto">
+                <div class="product-header">
+                    <h3>Box Encanto Floral</h3>
+                    <button class="fav-btn" aria-label="Favoritar"><i class="bi bi-heart"></i></button>
+                </div>
+                <p>Mix de doces finos em embalagem luxo.</p>
+                <span class="preco">R$ 89,90</span>
+                <button class="add-carrinho"><i class="bi bi-cart-plus"></i></button>
+            </div>
+        </div>
+
+        <div class="produto-card" data-category="gomas" data-price="6.90">
+            <div class="img-wrapper">
+                <img src="./img/AdobeStock_716013027.jpeg" alt="Gomas e Balas Coloridas">
+                <div class="overlay">
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+            <div class="info-produto">
+                <div class="product-header">
+                    <h3>Kit Gomas Coloridas</h3>
+                    <button class="fav-btn" aria-label="Favoritar"><i class="bi bi-heart"></i></button>
+                </div>
+                <p>Seleção doce e divertida para todas as idades.</p>
+                <span class="preco">R$ 6,90</span>
+                <button class="add-carrinho"><i class="bi bi-cart-plus"></i></button>
+            </div>
+        </div>
+
+        <div class="produto-card" data-category="cupcakes" data-price="12.90">
+            <div class="img-wrapper">
+                <img src="./img/AdobeStock_346954805.jpeg" alt="Cupcakes e Sobremesas">
+                <div class="overlay">
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+            <div class="info-produto">
+                <div class="product-header">
+                    <h3>Cupcake Especial</h3>
+                    <button class="fav-btn" aria-label="Favoritar"><i class="bi bi-heart"></i></button>
+                </div>
+                <p>Cupcake com recheio cremoso e cobertura artesanal.</p>
+                <span class="preco">R$ 12,90</span>
+                <button class="add-carrinho"><i class="bi bi-cart-plus"></i></button>
+            </div>
+        </div>
+
+        <div class="produto-card" data-category="diet" data-price="8.90">
+            <div class="img-wrapper">
+                <img src="./img/AdobeStock_716013027.jpeg" alt="Brownie Sem Açúcar">
+                <div class="overlay">
+                    <button class="btn-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+            <div class="info-produto">
+                <div class="product-header">
+                    <h3>Brownie Sem Açúcar</h3>
+                    <button class="fav-btn" aria-label="Favoritar"><i class="bi bi-heart"></i></button>
+                </div>
+                <p>Brownie fitness com cacau puro e cobertura de amêndoas.</p>
+                <span class="preco">R$ 8,90</span>
+                <button class="add-carrinho"><i class="bi bi-cart-plus"></i></button>
+            </div>
+        </div>
+    </main>
+
+    <section class="depoimentos">
+        <h2>Clientes Encantados</h2>
+        <div class="testimonials-grid">
+            <article class="testimonial-card">
+                <img src="./img/AdobeStock_346954805.jpeg" alt="Cliente feliz com doces">
+                <p>"A Doce Encanto fez a diferença na festa da minha filha. Atendimento impecável e sabores incríveis!"</p>
+                <span>— Laura, São Paulo</span>
+            </article>
+            <article class="testimonial-card">
+                <img src="./img/AdobeStock_716013027.jpeg" alt="Clientes comemorando">
+                <p>"O box floral chegou lindo e fresquinho. Recomendo para presentes e eventos especiais."</p>
+                <span>— Mariana, Pinheiros</span>
+            </article>
+        </div>
+    </section>
+
+    <section class="faq">
+        <h2>FAQ - Dúvidas Frequentes</h2>
+        <div class="faq-grid">
+            <details>
+                <summary>Qual é o prazo de produção dos doces?</summary>
+                <p>O prazo padrão é de 48 horas para encomendas personalizadas. Para pedidos urgentes, entre em contato direto pelo WhatsApp.</p>
+            </details>
+            <details>
+                <summary>Quais regiões de São Paulo vocês entregam?</summary>
+                <p>Atendemos toda a Grande São Paulo. Em breve teremos cálculo de frete automático via mapa para facilitar a entrega.</p>
+            </details>
+            <details>
+                <summary>Como conservar os doces?</summary>
+                <p>Mantenha refrigerado e consuma em até 3 dias para garantir frescor e sabor. Caixas personalizadas vêm com instruções de conservação.</p>
+            </details>
+            <details>
+                <summary>Posso retirar no local?</summary>
+                <p>Sim, você pode escolher retirada no momento do pedido. Basta selecionar a opção no carrinho e definir dia e horário.</p>
+            </details>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Doce Encanto. Feito com ❤️ por Nicolly Araujo.</p>
+        <div class="icones">
+            <a href="#"><i class="bi bi-whatsapp"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5511999999999" class="whatsapp-float" id="whatsappFloat" target="_blank" aria-label="Pedir pelo WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <script src="produto.js"></script>
+</body>
+</html>
